@@ -1,0 +1,21 @@
+@startuml
+actor Жилец
+participant Handler
+participant Repository
+participant validate
+database SQLite
+Жилец -> Handler: POST /create
+Handler -> Repository: create(room, description, category)
+Repository -> validate: validate(...)
+alt valid
+validate --> Repository: tuple
+Repository -> SQLite: INSERT + COMMIT
+SQLite --> Repository: id
+Repository --> Handler: id
+Handler --> Жилец: 303 /
+else invalid
+validate --> Repository: ValueError
+Repository --> Handler: ValueError
+Handler --> Жилец: 400
+end
+@enduml

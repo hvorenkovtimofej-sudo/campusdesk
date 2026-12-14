@@ -1,0 +1,2 @@
+# Запуск SonarQube
+Поднять локальный SonarQube, создать проект campusdesk, получить токен. Выполнить `python -m pytest --cov=. --cov-report=xml`, затем `sonar-scanner -Dsonar.host.url=http://localhost:9000 -Dsonar.token=ВАШ_ТОКЕН` (предварительно установить scanner). Токен не сохранять в Git. Экспортировать отчёт до и после рефакторинга. Десять фактических замечаний классифицировать в classification.md.

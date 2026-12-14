@@ -1,0 +1,16 @@
+Локальная оценка сложности AST: 1 + число if/for/while/except/условных выражений (приближённая, не Sonar).
+app.py:page: 5
+app.py:handler: 6
+app.py:respond: 1
+app.py:do_GET: 2
+app.py:do_POST: 5
+domain.py:validate: 4
+domain.py:next_status: 2
+domain.py:by_id: 1
+domain.py:by_category: 1
+domain.py:sort_requests: 1
+storage.py:__init__: 1
+storage.py:connect: 1
+storage.py:create: 1
+storage.py:list: 1
+storage.py:advance: 2
